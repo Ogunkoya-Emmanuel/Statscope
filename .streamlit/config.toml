@@ -1,0 +1,50 @@
+[browser]
+gatherUsageStats = false
+
+[server]
+enableStaticServing = true
+maxUploadSize = 50
+
+[theme]
+font = "Figtree"
+headingFont = "Bricolage Grotesque"
+baseRadius = "6px"
+buttonRadius = "6px"
+
+[[theme.fontFaces]]
+family = "Figtree"
+url = "app/static/figtree-latin-wght-normal.woff2"
+weight = "300 900"
+unicodeRange = "U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2212"
+
+[[theme.fontFaces]]
+family = "Figtree"
+url = "app/static/figtree-latin-ext-wght-normal.woff2"
+weight = "300 900"
+unicodeRange = "U+0100-02BA, U+1E00-1E9F, U+20A0-20AB"
+
+[[theme.fontFaces]]
+family = "Bricolage Grotesque"
+url = "app/static/bricolage-grotesque-latin-wght-normal.woff2"
+weight = "200 800"
+unicodeRange = "U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2212"
+
+[[theme.fontFaces]]
+family = "Bricolage Grotesque"
+url = "app/static/bricolage-grotesque-latin-ext-wght-normal.woff2"
+weight = "200 800"
+unicodeRange = "U+0100-02BA, U+1E00-1E9F, U+20A0-20AB"
+
+[theme.light]
+primaryColor = "#0b6e4f"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#eef5f1"
+textColor = "#14281f"
+borderColor = "#cfdcd5"
+
+[theme.dark]
+primaryColor = "#4cc38a"
+backgroundColor = "#11211a"
+secondaryBackgroundColor = "#1a3027"
+textColor = "#e6f0ea"
+borderColor = "#33503f"

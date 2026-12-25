@@ -1,23 +1,11 @@
-# Virtual environment
 venv/
 env/
-
-# Python
 __pycache__/
 *.pyc
-*.pyo
-*.egg-info/
-
-# Streamlit
-.streamlit/
-
-# IDE
+.pytest_cache/
+.streamlit/secrets.toml
+.env
 .vscode/
 .idea/
-
-# OS
 .DS_Store
 Thumbs.db
-
-# Environment
-.env

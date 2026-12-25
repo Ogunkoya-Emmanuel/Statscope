@@ -1,0 +1,151 @@
+matric_no,gender,department,level,study_hours_per_day,sleep_hours,attendance,cgpa,has_scholarship,survey_date,comment
+210156432,Male,Economics,200L,3.0,6.6,93%,3.12,No,30/03/2026,Power outages make reading hard
+210118655,Female,Accounting,300L,2.1,8.2,82%,2.62,No,09/04/2026,N/A
+210144800,Male,Economics,200L,2.6,7.1,92%,3.61,No,16/03/2026,
+210129981,Female,Statistics,300L,2.3,6.4,84%,3.31,No,10/04/2026,N/A
+210126587,Male,Computer Science,300L,3.0,5.9,73%,3.39,No,05/03/2026,Lectures move too fast for me
+210108495,Male,Accounting,200L,2.5,5.8,84%,2.53,No,16/03/2026,Lectures move too fast for me
+210191735,Female,Statistics,200L,2.6,8.3,86%,3.45,No,31/03/2026,
+210110641,Male,Accounting,300L,1.2,7.1,94%,2.82,No,26/03/2026,N/A
+210175390,Female,Economics,400L,2.0,6.6,73%,2.68,No,07/03/2026,Power outages make reading hard
+210150247,Female,Computer Science,200L,5.2,6.1,90%,3.26,No,29/03/2026,I study better in the library at night
+210113156,Male,Computer Science,400L,2.1,5.3,64%,2.78,No,17/03/2026,N/A
+210191869,Female,Statistics,300L,1.6,6.4,91%,3.55,No,02/04/2026,Lectures move too fast for me
+210140611,Female,Statistics,400L,3.4,7.5,74%,3.7,Yes,10/04/2026,Power outages make reading hard
+210106699,Female,Computer Science,200L,4.8,6.1,68%,3.47,No,10/03/2026,Group study helps me understand difficult topics
+210137266,Male,Computer Science,400L,1.1,6.3,81%,2.93,No,24/03/2026,
+210174807,Female,Computer Science,300L,2.7,6.3,99%,3.81,Yes,03/03/2026,N/A
+210142687,Male,Accounting,400L,2.2,6.6,66%,1.93,No,22/03/2026,I study better in the library at night
+210109256,Male,Economics,400L,0.7,4.7,68%,2.4,No,04/04/2026,N/A
+210199135,Female,Economics,200L,4.0,6.2,79%,3.71,No,08/04/2026,N/A
+210190480,Male,Accounting,200L,3.0,5.6,72%,3.33,No,02/04/2026,I study better in the library at night
+210168811,Male,Statistics,400L,3.1,7.5,91%,4.29,Yes,13/03/2026,I study better in the library at night
+210138931,Female,Statistics,300L,2.0,5.7,74%,3.47,No,17/03/2026,Group study helps me understand difficult topics
+210137399,Male,Economics,200L,3.6,7.1,79%,3.61,No,10/04/2026,Power outages make reading hard
+210181226,Female,Statistics,300L,2.3,8.2,92%,3.67,No,02/04/2026,I study better in the library at night
+210123371,Male,Statistics,400L,2.8,6.2,77%,3.63,No,07/04/2026,N/A
+210106101,Male,Computer Science,200L,1.6,5.8,88%,2.91,No,11/03/2026,Power outages make reading hard
+210123004,Female,Computer Science,400L,1.4,6.7,71%,2.9,No,16/03/2026,I study better in the library at night
+210115066,Female,Accounting,200L,4.7,6.5,75%,3.94,No,03/04/2026,N/A
+210125552,Female,Economics,300L,2.3,5.4,63%,3.53,No,15/03/2026,Lectures move too fast for me
+210176056,Female,Computer Science,300L,3.4,7.0,100%,3.73,Yes,01/04/2026,
+210143222,Female,Computer Science,300L,3.0,8.7,82%,3.59,No,07/03/2026,N/A
+210192340,Female,Statistics,300L,2.4,6.2,88%,3.45,No,04/03/2026,Lectures move too fast for me
+210143319,Female,Statistics,200L,2.3,6.3,84%,3.79,No,07/04/2026,N/A
+210134320,Female,Statistics,200L,3.8,5.4,90%,3.68,No,14/03/2026,I study better in the library at night
+210127785,Male,Economics,300L,2.6,6.9,86%,3.83,Yes,09/03/2026,Power outages make reading hard
+210112872,Female,Statistics,400L,2.8,5.1,100%,3.2,No,12/03/2026,I study better in the library at night
+210137458,Male,Computer Science,200L,3.0,5.3,74%,3.18,No,02/03/2026,I study better in the library at night
+210146857,Female,Statistics,300L,4.5,7.9,70%,3.76,No,01/04/2026,Lectures move too fast for me
+210167169,Female,Accounting,200L,3.9,5.5,76%,3.63,No,06/04/2026,Power outages make reading hard
+210197940,Male,Statistics,300L,3.5,7.7,71%,3.94,Yes,02/03/2026,Power outages make reading hard
+210175642,Female,Statistics,200L,2.3,8.2,94%,3.06,No,25/03/2026,Lectures move too fast for me
+210125279,Male,Accounting,200L,1.2,,92%,2.66,No,16/03/2026,I study better in the library at night
+210153577,Male,Computer Science,400L,4.2,,77%,3.84,Yes,28/03/2026,Power outages make reading hard
+210178276,Male,Accounting,400L,4.3,8.6,72%,3.43,No,30/03/2026,N/A
+210119626,Male,Economics,400L,2.8,6.3,81%,2.72,No,31/03/2026,Power outages make reading hard
+210181865,Male,Economics,400L,3.7,5.8,100%,4.03,No,03/03/2026,Lectures move too fast for me
+210140396,Female,Statistics,200L,4.0,5.0,54%,3.45,No,03/03/2026,Power outages make reading hard
+210138949,Female,Computer Science,400L,4.1,6.5,95%,4.04,Yes,08/04/2026,I study better in the library at night
+210169709,Female,Computer Science,200L,4.2,8.1,75%,3.61,No,05/03/2026,Group study helps me understand difficult topics
+210150219,Female,Accounting,200L,2.4,7.6,97%,3.76,No,22/03/2026,Group study helps me understand difficult topics
+210165770,Male,Computer Science,200L,5.0,5.5,77%,3.71,Yes,21/03/2026,I study better in the library at night
+210178282,Female,Computer Science,400L,1.4,5.6,79%,3.31,No,17/03/2026,N/A
+210130162,Female,Statistics,200L,4.1,5.9,70%,3.25,No,04/03/2026,N/A
+210149123,Male,Computer Science,400L,3.6,,75%,3.23,Yes,08/03/2026,Lectures move too fast for me
+210140568,Female,Computer Science,200L,4.1,6.3,100%,3.98,Yes,22/03/2026,Group study helps me understand difficult topics
+210141147,Female,Statistics,400L,5.4,6.7,100%,4.07,No,06/03/2026,Lectures move too fast for me
+210129636,Male,Accounting,300L,4.9,6.8,85%,4.06,Yes,31/03/2026,N/A
+210131137,Female,Computer Science,200L,1.5,6.2,73%,3.02,Yes,05/04/2026,Group study helps me understand difficult topics
+210133061,Female,Accounting,300L,0.8,6.5,59%,2.13,No,28/03/2026,Group study helps me understand difficult topics
+210150705,Male,Computer Science,200L,4.1,6.7,83%,3.76,No,04/04/2026,I study better in the library at night
+210173499,Female,Economics,300L,1.7,6.4,83%,2.89,No,26/03/2026,Lectures move too fast for me
+210191922,Male,Economics,400L,3.0,7.1,85%,3.74,No,29/03/2026,Lectures move too fast for me
+210107047,Male,Economics,200L,4.1,8.6,87%,3.62,No,03/03/2026,Power outages make reading hard
+210161105,Female,Statistics,400L,0.9,,68%,2.69,No,23/03/2026,N/A
+210169501,Male,Computer Science,300L,0.3,6.6,80%,3.17,No,11/03/2026,Power outages make reading hard
+210121499,Male,Statistics,300L,3.3,4.6,86%,4.24,Yes,09/03/2026,I study better in the library at night
+210186895,Male,Computer Science,200L,3.1,6.9,100%,4.41,Yes,06/04/2026,
+210166482,Female,Statistics,400L,2.7,4.4,100%,3.48,No,04/04/2026,Power outages make reading hard
+210183673,Female,Accounting,300L,3.1,5.0,85%,3.3,No,06/03/2026,
+210160173,Female,Statistics,400L,1.9,7.4,75%,3.73,No,10/04/2026,Lectures move too fast for me
+210131011,Female,Economics,300L,1.0,7.3,81%,2.84,No,23/03/2026,Lectures move too fast for me
+210149895,Female,Computer Science,400L,2.8,6.3,78%,2.98,No,26/03/2026,Lectures move too fast for me
+210139988,Female,Accounting,400L,1.7,,74%,2.75,No,04/03/2026,N/A
+210145840,Female,Economics,400L,0.9,6.1,81%,2.92,No,06/04/2026,Group study helps me understand difficult topics
+210173634,Female,Statistics,200L,3.7,5.8,75%,3.23,No,08/04/2026,I study better in the library at night
+210115930,Male,Accounting,300L,2.9,7.2,93%,2.87,No,01/04/2026,Power outages make reading hard
+210191682,Male,Accounting,400L,3.5,9.0,86%,3.15,No,08/03/2026,N/A
+210132314,Male,Accounting,300L,1.7,6.7,86%,3.26,No,23/03/2026,Group study helps me understand difficult topics
+210182265,Female,Computer Science,200L,2.1,5.6,82%,2.87,No,18/03/2026,Group study helps me understand difficult topics
+210136983,Male,Statistics,300L,1.7,5.2,75%,2.92,No,17/03/2026,Group study helps me understand difficult topics
+210115655,Male,Statistics,400L,1.8,6.4,72%,3.13,No,23/03/2026,I study better in the library at night
+210121602,Male,Accounting,300L,3.3,6.3,84%,3.58,No,30/03/2026,Group study helps me understand difficult topics
+210180593,Female,Computer Science,300L,2.0,5.2,77%,2.9,No,30/03/2026,Group study helps me understand difficult topics
+210121099,Female,Statistics,400L,3.5,6.6,90%,3.89,No,11/03/2026,I study better in the library at night
+210113976,Male,Accounting,300L,3.4,,87%,3.03,No,08/04/2026,Power outages make reading hard
+210110298,Male,Economics,200L,5.6,7.7,75%,3.87,No,19/03/2026,Power outages make reading hard
+210179367,Male,Computer Science,400L,1.2,7.7,83%,2.73,No,31/03/2026,N/A
+210160197,Male,Computer Science,300L,4.2,7.7,72%,4.11,Yes,05/04/2026,Lectures move too fast for me
+210106018,Female,Computer Science,400L,2.9,6.0,78%,3.31,No,15/03/2026,Power outages make reading hard
+210112325,Male,Statistics,400L,3.0,7.1,82%,3.27,No,05/04/2026,I study better in the library at night
+210121435,Female,Statistics,200L,1.1,6.4,57%,2.58,No,05/03/2026,N/A
+210188590,Male,Accounting,400L,2.4,6.1,86%,3.07,No,13/03/2026,
+210133122,Male,Computer Science,200L,4.0,6.1,90%,3.99,No,30/03/2026,Group study helps me understand difficult topics
+210156351,Male,Computer Science,200L,2.9,5.1,84%,2.76,No,01/04/2026,Lectures move too fast for me
+210175407,Male,Computer Science,400L,3.1,4.9,81%,2.96,No,09/04/2026,N/A
+210185076,Male,Economics,200L,2.6,7.4,81%,3.16,No,18/03/2026,I study better in the library at night
+210125883,Female,Statistics,200L,4.5,6.3,77%,4.67,Yes,02/03/2026,Group study helps me understand difficult topics
+210194222,Male,Computer Science,400L,3.0,6.7,83%,3.8,Yes,19/03/2026,Power outages make reading hard
+210141775,Male,Statistics,200L,0.1,7.6,74%,2.71,No,01/04/2026,Power outages make reading hard
+210199188,Female,Statistics,300L,2.1,4.6,85%,3.39,No,06/03/2026,Lectures move too fast for me
+210183191,Male,Accounting,400L,0.4,5.6,66%,3.09,No,09/03/2026,Group study helps me understand difficult topics
+210175626,Female,Economics,300L,0.0,6.7,83%,2.53,No,18/03/2026,Group study helps me understand difficult topics
+210161840,Male,Computer Science,200L,2.3,6.9,86%,3.21,No,20/03/2026,Power outages make reading hard
+210193445,Female,Computer Science,400L,4.7,6.1,88%,4.32,Yes,19/03/2026,Power outages make reading hard
+210156809,Female,Accounting,200L,3.1,7.6,81%,3.56,No,22/03/2026,Lectures move too fast for me
+210194519,Female,Computer Science,200L,1.5,6.7,90%,3.41,No,26/03/2026,Lectures move too fast for me
+210103299,Male,Computer Science,200L,1.8,5.2,64%,2.64,No,26/03/2026,Group study helps me understand difficult topics
+210138596,Female,Economics,400L,4.5,5.5,95%,4.46,Yes,18/03/2026,
+210177111,Female,Computer Science,200L,3.2,7.4,89%,4.24,Yes,10/04/2026,I study better in the library at night
+210148728,Female,Computer Science,300L,3.1,7.0,90%,3.79,No,21/03/2026,Lectures move too fast for me
+210147099,Male,Economics,300L,2.9,4.4,90%,3.48,No,29/03/2026,Group study helps me understand difficult topics
+210193704,Female,Accounting,300L,3.0,8.0,78%,2.65,No,28/03/2026,I study better in the library at night
+210143263,Female,Statistics,300L,4.0,7.2,85%,4.05,Yes,17/03/2026,Lectures move too fast for me
+210115829,Female,Accounting,200L,3.7,8.0,95%,3.67,No,27/03/2026,
+210173660,Male,Statistics,200L,3.3,6.1,92%,3.8,No,30/03/2026,Power outages make reading hard
+210104701,Female,Economics,300L,1.6,6.2,86%,3.25,No,21/03/2026,N/A
+210171152,Female,Accounting,200L,3.7,5.3,69%,3.09,No,20/03/2026,
+210184591,Male,Statistics,400L,2.1,9.3,91%,3.0,No,25/03/2026,Power outages make reading hard
+210175374,Female,Computer Science,400L,4.4,6.3,100%,4.11,No,18/03/2026,Group study helps me understand difficult topics
+210144614,Female,Accounting,300L,1.3,8.2,95%,2.89,No,01/04/2026,Lectures move too fast for me
+210197009,Male,Statistics,400L,2.8,5.8,88%,3.33,No,16/03/2026,Lectures move too fast for me
+210130593,Female,Economics,300L,3.0,6.7,67%,2.96,No,05/03/2026,I study better in the library at night
+210114572,Male,Economics,300L,1.3,4.7,94%,2.79,No,21/03/2026,Power outages make reading hard
+210145266,Female,Computer Science,300L,5.2,6.1,89%,3.23,No,07/04/2026,Power outages make reading hard
+210143733,Female,Economics,200L,4.9,7.6,59%,4.05,No,13/03/2026,Lectures move too fast for me
+210197157,Female,Statistics,200L,2.4,5.1,89%,3.39,No,14/03/2026,I study better in the library at night
+210180211,Male,Statistics,300L,4.0,7.7,70%,4.07,Yes,11/03/2026,
+210167808,Female,Computer Science,200L,3.5,6.9,71%,4.15,Yes,08/04/2026,I study better in the library at night
+210186448,Female,Statistics,300L,0.0,5.4,72%,2.53,No,07/03/2026,Lectures move too fast for me
+210113934,Female,Computer Science,200L,3.3,5.9,100%,3.05,No,19/03/2026,I study better in the library at night
+210163623,Male,Accounting,300L,2.9,6.0,81%,2.89,No,19/03/2026,Group study helps me understand difficult topics
+210168096,Female,Computer Science,400L,3.1,6.4,89%,3.11,No,24/03/2026,Group study helps me understand difficult topics
+210149490,Female,Computer Science,400L,1.6,5.9,100%,3.08,No,13/03/2026,Group study helps me understand difficult topics
+210137412,Female,Statistics,300L,2.6,5.6,100%,3.56,No,01/04/2026,Lectures move too fast for me
+210141080,Male,Accounting,300L,2.8,6.2,84%,2.53,No,04/04/2026,Lectures move too fast for me
+210121735,Female,Computer Science,400L,4.5,5.4,86%,3.89,No,19/03/2026,I study better in the library at night
+210189118,Female,Accounting,300L,3.4,5.1,72%,2.62,No,04/04/2026,I study better in the library at night
+210104369,Male,Computer Science,400L,3.0,6.4,78%,3.48,No,06/03/2026,
+210170757,Female,Computer Science,200L,5.0,7.5,95%,4.13,Yes,15/03/2026,I study better in the library at night
+210149730,Female,Accounting,400L,2.3,4.8,89%,2.95,No,06/04/2026,Group study helps me understand difficult topics
+210147491,Male,Economics,300L,2.5,6.5,86%,3.23,No,26/03/2026,N/A
+210152300,Male,Computer Science,200L,0.6,5.8,93%,2.72,No,08/03/2026,Group study helps me understand difficult topics
+210170298,Female,Computer Science,400L,5.0,5.4,81%,3.62,No,07/04/2026,
+210130386,Female,Accounting,300L,4.3,7.4,88%,3.16,No,06/04/2026,Group study helps me understand difficult topics
+210135017,Female,Computer Science,400L,4.2,5.9,97%,3.86,No,16/03/2026,Group study helps me understand difficult topics
+210121274,Male,Accounting,400L,3.9,8.1,95%,4.44,Yes,09/03/2026,N/A
+210125546,Male,Statistics,200L,3.1,5.6,99%,4.33,Yes,24/03/2026,N/A
+210193971,Female,Computer Science,400L,3.3,6.9,91%,4.11,Yes,25/03/2026,Power outages make reading hard
+210167255,Male,Computer Science,400L,2.7,6.2,82%,3.58,No,19/03/2026,Lectures move too fast for me
+210199645,Female,Accounting,300L,2.7,5.7,90%,3.0,No,30/03/2026,I study better in the library at night

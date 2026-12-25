@@ -1,0 +1,321 @@
+order_id,order_date,state,category,quantity,unit_price,total,payment_method,delivered_on_time,rating,review
+ORD-00001,2025-07-01,Lagos,Phones & Accessories,1,"₦66,560","₦66,560",Transfer,TRUE,4,Fast delivery and good packaging
+ORD-00002,2025-07-02,Oyo,Foodstuff,5,"₦4,930","₦24,650",Card,TRUE,1,Delivery took longer than promised
+ORD-00003,2025-07-02,Lagos,Home,4,"₦12,240","₦48,960",Transfer,FALSE,4,Customer service was very helpful
+ORD-00004,2025-07-03,Oyo,Phones & Accessories,1,"₦45,720","₦45,720",Transfer,TRUE,5,
+ORD-00005,2025-07-04,Rivers,Beauty,1,"₦4,850","₦4,850",Card,FALSE,4,Delivery took longer than promised
+ORD-00006,2025-07-05,Rivers,Clothing,5,"₦15,950","₦79,750",Cash on delivery,TRUE,5,Customer service was very helpful
+ORD-00007,2025-07-05,Oyo,Foodstuff,2,"₦6,100","₦12,200",Cash on delivery,TRUE,5,Customer service was very helpful
+ORD-00008,2025-07-07,Rivers,Foodstuff,5,"₦3,920","₦2,450,000",Card,TRUE,N/A,Customer service was very helpful
+ORD-00009,2025-07-09,Oyo,Foodstuff,1,"₦3,870","₦3,870",Transfer,FALSE,4,
+ORD-00010,2025-07-10,Kano,Foodstuff,1,"₦4,730","₦4,730",Transfer,TRUE,5,
+ORD-00011,2025-07-13,Rivers,Foodstuff,2,"₦4,550","₦9,100",Card,TRUE,N/A,Customer service was very helpful
+ORD-00012,2025-07-13,Lagos,Phones & Accessories,4,"₦30,000","₦120,000",Card,TRUE,N/A,Customer service was very helpful
+ORD-00013,2025-07-15,lagos ,Foodstuff,1,"₦5,240","₦5,240",Transfer,TRUE,2,
+ORD-00014,2025-07-15,Lagos,Phones & Accessories,3,"₦23,030","₦69,090",USSD,TRUE,5,
+ORD-00015,2025-07-20,Lagos,Beauty,1,"₦5,910","₦5,910",Transfer,TRUE,5,
+ORD-00016,2025-07-21,Lagos,Foodstuff,3,"₦4,120","₦12,360",Cash on delivery,TRUE,4,
+ORD-00017,2025-07-25,Rivers,Foodstuff,5,"₦4,270","₦21,350",Cash on delivery,TRUE,4,
+ORD-00018,2025-07-26,Lagos,Beauty,4,"₦7,140","₦28,560",Cash on delivery,TRUE,N/A,Fast delivery and good packaging
+ORD-00019,2025-07-26,Lagos,Clothing,2,"₦8,980","₦17,960",USSD,TRUE,N/A,Delivery took longer than promised
+ORD-00020,2025-07-26,Rivers,Phones & Accessories,2,"₦44,780","₦89,560",Transfer,TRUE,N/A,Fast delivery and good packaging
+ORD-00021,2025-07-28,Lagos,Foodstuff,1,"₦4,380","₦4,380",USSD,FALSE,4,Item was exactly as described
+ORD-00022,2025-08-01,Lagos,Clothing,2,"₦10,420","₦20,840",Transfer,TRUE,4,Item was exactly as described
+ORD-00023,2025-08-01,Kano,Foodstuff,5,"₦3,270","₦16,350",Card,TRUE,5,
+ORD-00024,2025-08-02,Rivers,Home,1,"₦11,400","₦11,400",USSD,TRUE,4,Delivery took longer than promised
+ORD-00025,2025-08-03,Abuja,Beauty,1,"₦7,270","₦7,270",Card,TRUE,5,
+ORD-00026,2025-08-05,Lagos,Foodstuff,4,"₦3,620","₦14,480",Card,TRUE,5,Customer service was very helpful
+ORD-00027,2025-08-07,Lagos,Foodstuff,2,"₦4,690","₦9,380",Transfer,TRUE,5,
+ORD-00028,2025-08-07,lagos ,Home,5,"₦20,060","₦100,300",Card,TRUE,4,Fast delivery and good packaging
+ORD-00029,2025-08-07,Rivers,Foodstuff,1,"₦5,970","₦5,970",Transfer,FALSE,4,Fast delivery and good packaging
+ORD-00030,2025-08-07,Lagos,Clothing,1,"₦18,170","₦18,170",Transfer,TRUE,3,
+ORD-00031,2025-08-08,Oyo,Home,3,"₦14,290","₦42,870",Transfer,TRUE,5,Fast delivery and good packaging
+ORD-00032,2025-08-08,Lagos,Beauty,4,"₦5,080","₦20,320",USSD,TRUE,5,Item was exactly as described
+ORD-00033,2025-08-08,Oyo,Home,5,"₦19,860","₦99,300",Card,TRUE,3,Customer service was very helpful
+ORD-00034,2025-08-09,Lagos,Phones & Accessories,1,"₦42,150","₦42,150",Cash on delivery,TRUE,3,Delivery took longer than promised
+ORD-00035,2025-08-10,Lagos,Beauty,1,"₦8,840","₦8,840",Transfer,FALSE,3,
+ORD-00036,2025-08-13,Lagos,Phones & Accessories,1,"₦39,230","₦39,230",Transfer,TRUE,3,Fast delivery and good packaging
+ORD-00037,2025-08-18,Lagos,Foodstuff,3,"₦6,270","₦18,810",Cash on delivery,TRUE,3,Fast delivery and good packaging
+ORD-00038,2025-08-18,Rivers,Phones & Accessories,1,"₦48,500","₦48,500",Transfer,TRUE,4,
+ORD-00039,2025-08-19,Rivers,Foodstuff,5,"₦5,560","₦27,800",USSD,TRUE,3,Customer service was very helpful
+ORD-00040,2025-08-20,Oyo,Beauty,2,"₦7,620","₦15,240",Transfer,TRUE,5,Fast delivery and good packaging
+ORD-00041,2025-08-20,Oyo,Beauty,3,"₦7,430","₦22,290",Transfer,FALSE,5,Item was exactly as described
+ORD-00042,2025-08-20,Lagos,Foodstuff,1,"₦4,930","₦4,930",Card,FALSE,3,Item was exactly as described
+ORD-00043,2025-08-21,Lagos,Foodstuff,3,"₦4,930","₦14,790",Transfer,FALSE,5,
+ORD-00044,2025-08-23,Rivers,Phones & Accessories,1,"₦50,440","₦50,440",Card,TRUE,4,Item was exactly as described
+ORD-00045,2025-08-25,Kano,Phones & Accessories,1,"₦34,690","₦34,690",Transfer,TRUE,5,Delivery took longer than promised
+ORD-00046,2025-08-26,Abuja,Home,1,"₦24,040","₦24,040",Cash on delivery,FALSE,4,
+ORD-00047,2025-08-26,Rivers,Home,1,"₦15,170","₦15,170",Transfer,TRUE,1,Fast delivery and good packaging
+ORD-00048,2025-08-28,Kano,Home,1,"₦19,950","₦19,950",Transfer,TRUE,3,
+ORD-00049,2025-08-30,Kano,Beauty,1,"₦6,620","₦6,620",Transfer,TRUE,4,
+ORD-00050,2025-09-01,Lagos,Clothing,4,"₦11,760","₦47,040",Transfer,FALSE,5,Fast delivery and good packaging
+ORD-00051,2025-09-01,Oyo,Foodstuff,1,"₦7,800","₦7,800",Transfer,TRUE,2,Item was exactly as described
+ORD-00052,2025-09-03,Lagos,Phones & Accessories,1,"₦36,710","₦36,710",Card,TRUE,3,
+ORD-00053,2025-09-04,Abuja,Foodstuff,5,"₦3,420","₦17,100",Cash on delivery,TRUE,4,Delivery took longer than promised
+ORD-00054,2025-09-04,Abuja,Beauty,2,"₦5,680","₦11,360",Transfer,TRUE,1,
+ORD-00055,2025-09-07,Lagos,Foodstuff,3,"₦4,350","₦13,050",Transfer,TRUE,3,Fast delivery and good packaging
+ORD-00056,2025-09-07,Lagos,Foodstuff,2,"₦8,070","₦16,140",Cash on delivery,FALSE,N/A,
+ORD-00057,2025-09-08,Rivers,Foodstuff,4,"₦4,960","₦19,840",Transfer,FALSE,3,Item was exactly as described
+ORD-00058,2025-09-08,Oyo,Foodstuff,1,"₦5,950","₦5,950",Cash on delivery,TRUE,N/A,Item was exactly as described
+ORD-00059,2025-09-08,Rivers,Beauty,1,"₦5,300","₦5,300",Cash on delivery,TRUE,4,Fast delivery and good packaging
+ORD-00060,2025-09-10,Lagos,Foodstuff,1,"₦5,150","₦5,150",Transfer,TRUE,3,
+ORD-00061,2025-09-10,Lagos,Foodstuff,2,"₦5,580","₦11,160",Transfer,TRUE,1,Item was exactly as described
+ORD-00062,2025-09-10,Abuja,Home,5,"₦24,680","₦123,400",Cash on delivery,TRUE,5,Customer service was very helpful
+ORD-00063,2025-09-13,Kano,Home,1,"₦13,240","₦13,240",Card,FALSE,4,Customer service was very helpful
+ORD-00064,2025-09-14,Abuja,Clothing,5,"₦14,670","₦73,350",Card,TRUE,3,Delivery took longer than promised
+ORD-00065,2025-09-14,Lagos,Clothing,2,"₦13,610","₦27,220",USSD,TRUE,5,Item was exactly as described
+ORD-00066,2025-09-14,Abuja,Foodstuff,4,"₦3,660","₦14,640",Card,TRUE,2,Fast delivery and good packaging
+ORD-00067,2025-09-16,Kano,Home,5,"₦15,710","₦78,550",Card,TRUE,3,
+ORD-00068,2025-09-18,Rivers,Beauty,1,"₦6,410","₦6,410",Cash on delivery,TRUE,N/A,Delivery took longer than promised
+ORD-00069,2025-09-19,Rivers,Clothing,1,"₦7,080","₦7,080",Transfer,TRUE,4,
+ORD-00070,2025-09-19,Abuja,Foodstuff,4,"₦5,510","₦22,040",Transfer,FALSE,4,Item was exactly as described
+ORD-00071,2025-09-21,Lagos,Foodstuff,2,"₦5,440","₦10,880",Transfer,TRUE,N/A,Customer service was very helpful
+ORD-00072,2025-09-22,Rivers,Phones & Accessories,2,"₦35,990","₦71,980",Card,FALSE,4,Fast delivery and good packaging
+ORD-00073,2025-09-24,Rivers,Foodstuff,1,"₦3,410","₦3,410",USSD,FALSE,1,Fast delivery and good packaging
+ORD-00074,2025-09-24,Rivers,Foodstuff,1,"₦6,890","₦6,890",Card,FALSE,4,Delivery took longer than promised
+ORD-00075,2025-09-24,Lagos,Phones & Accessories,4,"₦42,980","₦171,920",Transfer,FALSE,4,
+ORD-00076,2025-09-25,Lagos,Phones & Accessories,2,"₦51,880","₦103,760",USSD,FALSE,5,
+ORD-00077,2025-09-27,Lagos,Foodstuff,1,"₦6,790","₦6,790",Transfer,FALSE,5,Item was exactly as described
+ORD-00078,2025-09-29,Rivers,Phones & Accessories,5,"₦35,420","₦177,100",Transfer,TRUE,4,
+ORD-00079,2025-09-30,Kano,Foodstuff,1,"₦5,860","₦5,860",Card,TRUE,5,Delivery took longer than promised
+ORD-00080,2025-10-02,Lagos,Phones & Accessories,5,"₦38,060","₦190,300",Transfer,TRUE,1,Delivery took longer than promised
+ORD-00081,2025-10-04,Rivers,Clothing,3,"₦12,580","₦37,740",Transfer,FALSE,N/A,Customer service was very helpful
+ORD-00082,2025-10-09,Lagos,Phones & Accessories,2,"₦39,740","₦79,480",Cash on delivery,TRUE,5,
+ORD-00083,2025-10-10,Abuja,Foodstuff,2,"₦4,810","₦9,620",Card,TRUE,5,Customer service was very helpful
+ORD-00084,2025-10-11,Abuja,Beauty,1,"₦9,190","₦9,190",USSD,TRUE,5,Delivery took longer than promised
+ORD-00085,2025-10-12,Lagos,Clothing,2,"₦13,250","₦26,500",Transfer,TRUE,N/A,Delivery took longer than promised
+ORD-00086,2025-10-15,Lagos,Phones & Accessories,5,"₦39,220","₦196,100",USSD,FALSE,5,Fast delivery and good packaging
+ORD-00087,2025-10-15,Lagos,Beauty,5,"₦6,510","₦32,550",Cash on delivery,FALSE,3,Delivery took longer than promised
+ORD-00088,2025-10-16,Lagos,Beauty,5,"₦7,600","₦38,000",Transfer,TRUE,4,
+ORD-00089,2025-10-16,Abuja,Beauty,3,"₦5,580","₦16,740",Card,TRUE,5,Customer service was very helpful
+ORD-00090,2025-10-17,Lagos,Beauty,2,"₦6,160","₦12,320",Card,TRUE,5,Delivery took longer than promised
+ORD-00091,2025-10-17,Rivers,Clothing,4,"₦12,720","₦50,880",Transfer,TRUE,3,Delivery took longer than promised
+ORD-00092,2025-10-19,Lagos,Beauty,1,"₦6,070","₦6,070",Transfer,TRUE,5,Item was exactly as described
+ORD-00093,2025-10-19,Abuja,Foodstuff,5,"₦4,700","₦23,500",Cash on delivery,TRUE,1,Item was exactly as described
+ORD-00094,2025-10-19,Oyo,Clothing,2,"₦11,080","₦22,160",Transfer,TRUE,4,Customer service was very helpful
+ORD-00095,2025-10-20,Lagos,Foodstuff,2,"₦7,990","₦15,980",Card,FALSE,5,Delivery took longer than promised
+ORD-00096,2025-10-21,Abuja,Foodstuff,3,"₦6,750","₦20,250",Transfer,TRUE,5,Fast delivery and good packaging
+ORD-00097,2025-10-21,Abuja,Foodstuff,2,"₦5,420","₦10,840",USSD,FALSE,3,Delivery took longer than promised
+ORD-00098,2025-10-22,Abuja,Phones & Accessories,2,"₦40,400","₦80,800",Card,TRUE,3,Customer service was very helpful
+ORD-00099,2025-10-24,Rivers,Foodstuff,5,"₦8,390","₦41,950",Transfer,TRUE,4,Item was exactly as described
+ORD-00100,2025-10-28,Rivers,Clothing,1,"₦14,070","₦14,070",USSD,TRUE,4,Customer service was very helpful
+ORD-00101,2025-10-29,Lagos,Beauty,4,"₦6,880","₦27,520",Transfer,TRUE,4,Customer service was very helpful
+ORD-00102,2025-10-31,Rivers,Beauty,1,"₦7,600","₦7,600",Cash on delivery,FALSE,N/A,Item was exactly as described
+ORD-00103,2025-11-01,Abuja,Foodstuff,2,"₦5,270","₦10,540",Transfer,FALSE,4,Customer service was very helpful
+ORD-00104,2025-11-01,Oyo,Clothing,1,"₦18,510","₦18,510",Cash on delivery,FALSE,1,Item was exactly as described
+ORD-00105,2025-11-02,Lagos,Beauty,1,"₦7,020","₦7,020",Cash on delivery,TRUE,3,Delivery took longer than promised
+ORD-00106,2025-11-05,Abuja,Foodstuff,1,"₦8,270","₦8,270",Cash on delivery,TRUE,4,Customer service was very helpful
+ORD-00107,2025-11-05,Oyo,Foodstuff,2,"₦3,920","₦7,840",Card,TRUE,4,
+ORD-00108,2025-11-05,Rivers,Foodstuff,1,"₦5,820","₦5,820",Transfer,FALSE,3,Fast delivery and good packaging
+ORD-00109,2025-11-06,Rivers,Phones & Accessories,5,"₦32,170","₦160,850",Card,TRUE,4,
+ORD-00110,2025-11-06,Lagos,Foodstuff,5,"₦7,710","₦38,550",USSD,TRUE,3,
+ORD-00111,2025-11-07,Rivers,Clothing,1,"₦12,020","₦12,020",Transfer,FALSE,5,Customer service was very helpful
+ORD-00112,2025-11-08,Abuja,Foodstuff,1,"₦4,830","₦4,830",Transfer,TRUE,4,Item was exactly as described
+ORD-00113,2025-11-09,Oyo,Clothing,3,"₦16,480","₦49,440",Transfer,TRUE,N/A,Delivery took longer than promised
+ORD-00114,2025-11-11,Rivers,Clothing,3,"₦17,920","₦53,760",USSD,TRUE,4,
+ORD-00115,2025-11-11,Abuja,Clothing,1,"₦9,920","₦9,920",Transfer,TRUE,1,
+ORD-00116,2025-11-12,Kano,Foodstuff,4,"₦4,510","₦18,040",Transfer,TRUE,N/A,
+ORD-00117,2025-11-13,Rivers,Beauty,1,"₦5,010","₦5,010",Transfer,TRUE,4,Fast delivery and good packaging
+ORD-00118,2025-11-19,Rivers,Beauty,2,"₦7,380","₦14,760",Cash on delivery,FALSE,5,
+ORD-00119,2025-11-20,Lagos,Beauty,1,"₦6,950","₦6,950",Transfer,TRUE,2,
+ORD-00120,2025-11-21,Abuja,Foodstuff,2,"₦4,530","₦9,060",Card,FALSE,3,
+ORD-00121,2025-11-21,Lagos,Home,1,"₦13,880","₦13,880",Cash on delivery,FALSE,5,Delivery took longer than promised
+ORD-00122,2025-11-21,Rivers,Clothing,1,"₦11,960","₦11,960",Transfer,FALSE,1,
+ORD-00123,2025-11-22,Rivers,Foodstuff,1,"₦4,100","₦4,100",Cash on delivery,TRUE,4,Delivery took longer than promised
+ORD-00124,2025-11-22,Lagos,Phones & Accessories,3,"₦47,650","₦142,950",Card,TRUE,5,Fast delivery and good packaging
+ORD-00125,2025-11-23,Oyo,Clothing,2,"₦19,270","₦38,540",Card,TRUE,5,
+ORD-00126,2025-11-24,Oyo,Clothing,3,"₦8,150","₦24,450",Transfer,FALSE,5,Fast delivery and good packaging
+ORD-00127,2025-11-25,Lagos,Foodstuff,1,"₦4,810","₦4,810",Transfer,TRUE,3,Customer service was very helpful
+ORD-00128,2025-11-25,Kano,Foodstuff,3,"₦4,460","₦13,380",Card,TRUE,2,Delivery took longer than promised
+ORD-00129,2025-11-26,Abuja,Phones & Accessories,2,"₦47,330","₦94,660",Transfer,TRUE,5,
+ORD-00130,2025-11-27,Lagos,Beauty,2,"₦5,650","₦11,300",Transfer,TRUE,5,Delivery took longer than promised
+ORD-00131,2025-11-30,Lagos,Phones & Accessories,2,"₦40,450","₦80,900",Cash on delivery,TRUE,3,
+ORD-00132,2025-11-30,Rivers,Foodstuff,5,"₦3,830","₦19,150",Transfer,TRUE,4,Item was exactly as described
+ORD-00133,2025-12-01,Lagos,Phones & Accessories,3,"₦49,970","₦149,910",Transfer,TRUE,4,Fast delivery and good packaging
+ORD-00134,2025-12-01,Abuja,Foodstuff,4,"₦5,100","₦20,400",Card,TRUE,1,Delivery took longer than promised
+ORD-00135,2025-12-04,Lagos,Foodstuff,1,"₦4,780","₦4,780",Card,TRUE,N/A,Customer service was very helpful
+ORD-00136,2025-12-04,Oyo,Home,2,"₦18,210","₦36,420",Transfer,TRUE,N/A,
+ORD-00137,2025-12-05,Lagos,Foodstuff,3,"₦4,690","₦14,070",Transfer,FALSE,2,
+ORD-00138,2025-12-06,Rivers,Clothing,3,"₦9,020","₦27,060",Card,FALSE,5,Delivery took longer than promised
+ORD-00139,2025-12-07,Oyo,Phones & Accessories,2,"₦48,910","₦97,820",Transfer,TRUE,5,Fast delivery and good packaging
+ORD-00140,2025-12-08,Oyo,Foodstuff,1,"₦5,370","₦5,370",USSD,TRUE,4,Delivery took longer than promised
+ORD-00141,2025-12-08,Lagos,Home,1,"₦16,010","₦16,010",Cash on delivery,TRUE,N/A,Customer service was very helpful
+ORD-00142,2025-12-09,Lagos,Home,5,"₦21,300","₦106,500",Card,FALSE,5,Delivery took longer than promised
+ORD-00143,2025-12-10,lagos ,Foodstuff,1,"₦6,780","₦6,780",USSD,FALSE,4,
+ORD-00144,2025-12-11,lagos ,Phones & Accessories,3,"₦32,150","₦96,450",Transfer,TRUE,4,Item was exactly as described
+ORD-00145,2025-12-12,Oyo,Phones & Accessories,3,"₦34,770","₦104,310",Transfer,TRUE,4,Item was exactly as described
+ORD-00146,2025-12-13,Kano,Foodstuff,5,"₦7,370","₦36,850",USSD,TRUE,5,Item was exactly as described
+ORD-00147,2025-12-14,Oyo,Clothing,2,"₦19,050","₦38,100",Card,TRUE,5,Fast delivery and good packaging
+ORD-00148,2025-12-16,Oyo,Beauty,1,"₦6,030","₦6,030",Transfer,TRUE,5,Fast delivery and good packaging
+ORD-00149,2025-12-16,Abuja,Beauty,1,"₦5,400","₦5,400",Card,TRUE,5,Item was exactly as described
+ORD-00150,2025-12-16,Lagos,Clothing,5,"₦11,410","₦57,050",Cash on delivery,FALSE,4,Item was exactly as described
+ORD-00151,2025-12-16,Abuja,Foodstuff,2,"₦4,430","₦8,860",Card,FALSE,4,Delivery took longer than promised
+ORD-00152,2025-12-16,Lagos,Foodstuff,1,"₦3,380","₦3,380",Transfer,TRUE,3,
+ORD-00153,2025-12-17,Abuja,Clothing,1,"₦13,490","₦13,490",Transfer,TRUE,3,Item was exactly as described
+ORD-00154,2025-12-21,Abuja,Beauty,2,"₦5,280","₦10,560",Transfer,TRUE,N/A,
+ORD-00155,2025-12-22,Lagos,Phones & Accessories,2,"₦31,420","₦62,840",Transfer,TRUE,4,Delivery took longer than promised
+ORD-00156,2025-12-26,Lagos,Phones & Accessories,1,"₦53,610","₦53,610",Transfer,TRUE,N/A,Fast delivery and good packaging
+ORD-00157,2025-12-27,Lagos,Beauty,5,"₦6,150","₦30,750",Card,TRUE,4,
+ORD-00158,2025-12-28,Oyo,Foodstuff,1,"₦4,970","₦4,970",Transfer,FALSE,3,Item was exactly as described
+ORD-00159,2025-12-29,Rivers,Foodstuff,2,"₦5,920","₦11,840",Transfer,TRUE,2,Customer service was very helpful
+ORD-00160,2025-12-30,Oyo,Foodstuff,4,"₦6,200","₦24,800",Cash on delivery,TRUE,4,Fast delivery and good packaging
+ORD-00161,2025-12-31,Oyo,Home,2,"₦15,520","₦31,040",Transfer,TRUE,4,Customer service was very helpful
+ORD-00162,2026-01-01,Oyo,Foodstuff,1,"₦5,120","₦5,120",Cash on delivery,FALSE,3,
+ORD-00163,2026-01-02,Lagos,Foodstuff,3,"₦4,120","₦12,360",Card,TRUE,5,Fast delivery and good packaging
+ORD-00164,2026-01-02,Lagos,Phones & Accessories,2,"₦66,270","₦132,540",Card,TRUE,4,Delivery took longer than promised
+ORD-00165,2026-01-05,Rivers,Clothing,3,"₦15,940","₦47,820",Transfer,TRUE,5,Fast delivery and good packaging
+ORD-00166,2026-01-05,Kano,Foodstuff,1,"₦3,860","₦3,860",Card,FALSE,5,Customer service was very helpful
+ORD-00167,2026-01-05,Lagos,Beauty,2,"₦7,340","₦14,680",Transfer,TRUE,3,
+ORD-00168,2026-01-06,Lagos,Foodstuff,4,"₦6,080","₦24,320",Transfer,TRUE,N/A,
+ORD-00169,2026-01-08,Kano,Beauty,1,"₦8,290","₦8,290",Cash on delivery,TRUE,N/A,Delivery took longer than promised
+ORD-00170,2026-01-11,Rivers,Foodstuff,1,"₦8,050","₦8,050",Transfer,TRUE,5,
+ORD-00171,2026-01-12,Oyo,Home,2,"₦23,960","₦47,920",Transfer,TRUE,5,
+ORD-00172,2026-01-12,Rivers,Foodstuff,1,"₦4,460","₦4,460",Cash on delivery,TRUE,4,Customer service was very helpful
+ORD-00173,2026-01-12,Abuja,Beauty,2,"₦7,210","₦14,420",Transfer,TRUE,4,Delivery took longer than promised
+ORD-00174,2026-01-12,Kano,Beauty,4,"₦5,350","₦21,400",Transfer,FALSE,4,Fast delivery and good packaging
+ORD-00175,2026-01-14,Lagos,Foodstuff,5,"₦5,440","₦27,200",USSD,TRUE,2,Customer service was very helpful
+ORD-00176,2026-01-14,Abuja,Foodstuff,3,"₦5,300","₦15,900",Transfer,TRUE,3,
+ORD-00177,2026-01-18,Oyo,Clothing,5,"₦26,840","₦134,200",Transfer,TRUE,4,Customer service was very helpful
+ORD-00178,2026-01-19,Lagos,Phones & Accessories,3,"₦44,330","₦132,990",Cash on delivery,TRUE,3,
+ORD-00179,2026-01-21,Oyo,Phones & Accessories,5,"₦25,660","₦128,300",Transfer,TRUE,4,Fast delivery and good packaging
+ORD-00180,2026-01-26,Lagos,Beauty,5,"₦6,280","₦31,400",Transfer,TRUE,3,Fast delivery and good packaging
+ORD-00181,2026-01-28,Oyo,Phones & Accessories,1,"₦44,730","₦44,730",Cash on delivery,TRUE,N/A,Fast delivery and good packaging
+ORD-00182,2026-01-29,Rivers,Phones & Accessories,1,"₦31,790","₦31,790",Transfer,TRUE,N/A,
+ORD-00183,2026-01-30,Abuja,Phones & Accessories,1,"₦35,060","₦35,060",USSD,TRUE,N/A,Delivery took longer than promised
+ORD-00184,2026-02-03,Kano,Phones & Accessories,3,"₦39,840","₦119,520",Cash on delivery,TRUE,1,Customer service was very helpful
+ORD-00185,2026-02-03,Oyo,Phones & Accessories,1,"₦47,540","₦47,540",Cash on delivery,TRUE,5,Fast delivery and good packaging
+ORD-00186,2026-02-03,Rivers,Foodstuff,3,"₦4,960","₦14,880",Transfer,TRUE,4,Fast delivery and good packaging
+ORD-00187,2026-02-04,Lagos,Foodstuff,4,"₦4,140","₦16,560",Transfer,FALSE,2,Item was exactly as described
+ORD-00188,2026-02-07,Lagos,Foodstuff,3,"₦6,310","₦18,930",Cash on delivery,TRUE,5,
+ORD-00189,2026-02-09,Oyo,Foodstuff,2,"₦4,530","₦9,060",Cash on delivery,TRUE,3,Item was exactly as described
+ORD-00190,2026-02-10,Kano,Beauty,3,"₦6,620","₦19,860",Transfer,TRUE,5,
+ORD-00191,2026-02-13,Oyo,Foodstuff,3,"₦3,680","₦11,040",Transfer,TRUE,5,Item was exactly as described
+ORD-00192,2026-02-13,Kano,Foodstuff,1,"₦4,270","₦4,270",Transfer,TRUE,4,
+ORD-00193,2026-02-14,Lagos,Clothing,1,"₦16,330","₦16,330",Transfer,FALSE,5,Delivery took longer than promised
+ORD-00194,2026-02-17,Rivers,Foodstuff,1,"₦3,480","₦3,480",Transfer,TRUE,4,Item was exactly as described
+ORD-00195,2026-02-17,Rivers,Foodstuff,2,"₦5,120","₦10,240",Card,TRUE,5,Item was exactly as described
+ORD-00196,2026-02-18,Oyo,Phones & Accessories,4,"₦52,690","₦210,760",Card,FALSE,1,Item was exactly as described
+ORD-00197,2026-02-19,Abuja,Clothing,4,"₦12,660","₦50,640",Transfer,FALSE,4,Delivery took longer than promised
+ORD-00198,2026-02-21,Oyo,Clothing,2,"₦14,790","₦29,580",Transfer,FALSE,4,Customer service was very helpful
+ORD-00199,2026-02-21,Lagos,Home,5,"₦13,170","₦65,850",Transfer,TRUE,2,Delivery took longer than promised
+ORD-00200,2026-02-22,Oyo,Home,1,"₦24,180","₦24,180",Transfer,TRUE,4,Customer service was very helpful
+ORD-00201,2026-02-22,Oyo,Phones & Accessories,1,"₦58,130","₦58,130",Transfer,FALSE,5,
+ORD-00202,2026-02-24,Abuja,Phones & Accessories,1,"₦46,870","₦46,870",USSD,TRUE,5,Delivery took longer than promised
+ORD-00203,2026-02-25,Lagos,Phones & Accessories,1,"₦28,510","₦28,510",Transfer,FALSE,3,Fast delivery and good packaging
+ORD-00204,2026-02-26,Lagos,Foodstuff,2,"₦4,030","₦8,060",Transfer,TRUE,5,Customer service was very helpful
+ORD-00205,2026-02-27,Lagos,Home,4,"₦22,310","₦89,240",Card,TRUE,5,
+ORD-00206,2026-02-27,Rivers,Foodstuff,1,"₦8,050","₦8,050",USSD,TRUE,3,
+ORD-00207,2026-02-28,Lagos,Foodstuff,4,"₦5,650","₦22,600",Cash on delivery,TRUE,4,Delivery took longer than promised
+ORD-00208,2026-03-03,Lagos,Clothing,3,"₦19,140","₦57,420",Card,TRUE,5,
+ORD-00209,2026-03-03,Lagos,Clothing,1,"₦12,040","₦12,040",Transfer,FALSE,4,
+ORD-00210,2026-03-04,Abuja,Foodstuff,1,"₦5,020","₦5,020",Transfer,TRUE,3,Delivery took longer than promised
+ORD-00211,2026-03-04,Abuja,Home,3,"₦17,530","₦52,590",Transfer,FALSE,5,Fast delivery and good packaging
+ORD-00212,2026-03-04,Rivers,Phones & Accessories,4,"₦49,360","₦197,440",Cash on delivery,TRUE,5,Customer service was very helpful
+ORD-00213,2026-03-05,Rivers,Clothing,4,"₦9,570","₦38,280",Cash on delivery,TRUE,4,Fast delivery and good packaging
+ORD-00214,2026-03-05,Kano,Foodstuff,1,"₦6,660","₦6,660",Card,TRUE,N/A,
+ORD-00215,2026-03-06,Rivers,Home,1,"₦24,420","₦24,420",Cash on delivery,FALSE,5,Fast delivery and good packaging
+ORD-00216,2026-03-06,Abuja,Foodstuff,2,"₦3,950","₦7,900",Card,TRUE,4,Item was exactly as described
+ORD-00217,2026-03-06,Lagos,Phones & Accessories,1,"₦31,680","₦31,680",Card,FALSE,5,
+ORD-00218,2026-03-07,Kano,Home,1,"₦19,170","₦19,170",Transfer,TRUE,3,Customer service was very helpful
+ORD-00219,2026-03-08,Lagos,Home,2,"₦14,920","₦29,840",Transfer,FALSE,2,Delivery took longer than promised
+ORD-00220,2026-03-09,Oyo,Home,4,"₦9,720","₦38,880",Transfer,TRUE,5,Fast delivery and good packaging
+ORD-00221,2026-03-12,Lagos,Beauty,2,"₦9,340","₦18,680",USSD,TRUE,1,
+ORD-00222,2026-03-12,Rivers,Foodstuff,2,"₦5,490","₦10,980",Cash on delivery,TRUE,3,Delivery took longer than promised
+ORD-00223,2026-03-12,Lagos,Foodstuff,2,"₦4,690","₦9,380",Cash on delivery,TRUE,5,
+ORD-00224,2026-03-13,Abuja,Phones & Accessories,1,"₦75,710","₦75,710",Cash on delivery,TRUE,N/A,Fast delivery and good packaging
+ORD-00225,2026-03-13,Lagos,Foodstuff,3,"₦5,470","₦16,410",Cash on delivery,TRUE,5,Fast delivery and good packaging
+ORD-00226,2026-03-15,Rivers,Home,5,"₦14,610","₦73,050",Transfer,TRUE,2,
+ORD-00227,2026-03-15,Oyo,Foodstuff,1,"₦5,430","₦5,430",Cash on delivery,TRUE,5,Delivery took longer than promised
+ORD-00228,2026-03-19,Oyo,Foodstuff,3,"₦4,090","₦12,270",Transfer,TRUE,4,
+ORD-00229,2026-03-21,Lagos,Foodstuff,2,"₦4,390","₦8,780",Card,TRUE,4,Item was exactly as described
+ORD-00230,2026-03-22,Lagos,Foodstuff,1,"₦5,850","₦5,850",Transfer,FALSE,N/A,Item was exactly as described
+ORD-00231,2026-03-22,Rivers,Phones & Accessories,1,"₦39,070","₦39,070",USSD,TRUE,1,Delivery took longer than promised
+ORD-00232,2026-03-22,Rivers,Foodstuff,4,"₦4,750","₦19,000",Cash on delivery,TRUE,4,Fast delivery and good packaging
+ORD-00233,2026-03-23,Oyo,Home,2,"₦26,900","₦53,800",Transfer,TRUE,5,
+ORD-00234,2026-03-26,Kano,Clothing,2,"₦17,610","₦35,220",Cash on delivery,TRUE,4,Customer service was very helpful
+ORD-00235,2026-03-28,Abuja,Phones & Accessories,5,"₦55,040","₦275,200",Cash on delivery,TRUE,4,Fast delivery and good packaging
+ORD-00236,2026-03-29,Lagos,Beauty,5,"₦8,800","₦44,000",Transfer,TRUE,N/A,
+ORD-00237,2026-03-29,Oyo,Beauty,1,"₦8,700","₦8,700",Card,TRUE,3,
+ORD-00238,2026-03-30,Lagos,Foodstuff,1,"₦7,680","₦7,680",Transfer,TRUE,4,
+ORD-00239,2026-03-31,Abuja,Beauty,1,"₦7,680","₦7,680",Card,FALSE,4,Delivery took longer than promised
+ORD-00240,2026-04-02,Abuja,Home,5,"₦28,350","₦141,750",Cash on delivery,TRUE,2,Delivery took longer than promised
+ORD-00241,2026-04-03,Abuja,Clothing,1,"₦11,250","₦11,250",Cash on delivery,TRUE,5,Delivery took longer than promised
+ORD-00242,2026-04-03,Kano,Phones & Accessories,1,"₦42,390","₦42,390",Transfer,TRUE,2,Customer service was very helpful
+ORD-00243,2026-04-07,Rivers,Home,4,"₦12,670","₦50,680",Card,TRUE,3,
+ORD-00244,2026-04-08,Abuja,Home,3,"₦16,410","₦49,230",Card,TRUE,4,
+ORD-00245,2026-04-09,Rivers,Foodstuff,2,"₦6,110","₦12,220",Transfer,TRUE,3,Item was exactly as described
+ORD-00246,2026-04-09,Rivers,Foodstuff,1,"₦7,720","₦7,720",Transfer,TRUE,4,
+ORD-00247,2026-04-11,Rivers,Home,1,"₦15,180","₦15,180",Transfer,TRUE,5,
+ORD-00248,2026-04-11,Abuja,Clothing,2,"₦14,350","₦28,700",Transfer,TRUE,4,Customer service was very helpful
+ORD-00249,2026-04-11,Rivers,Foodstuff,2,"₦4,910","₦9,820",Transfer,FALSE,5,Delivery took longer than promised
+ORD-00250,2026-04-15,Abuja,Clothing,3,"₦11,940","₦35,820",Card,TRUE,5,
+ORD-00251,2026-04-15,Lagos,Foodstuff,1,"₦4,000","₦4,000",USSD,TRUE,4,Delivery took longer than promised
+ORD-00252,2026-04-17,Lagos,Home,1,"₦18,250","₦18,250",Card,TRUE,1,Delivery took longer than promised
+ORD-00253,2026-04-17,Oyo,Foodstuff,1,"₦3,500","₦3,500",Card,FALSE,5,Item was exactly as described
+ORD-00254,2026-04-18,Lagos,Foodstuff,1,"₦5,550","₦5,550",Cash on delivery,TRUE,4,Delivery took longer than promised
+ORD-00255,2026-04-18,Abuja,Foodstuff,5,"₦5,430","₦27,150",Card,FALSE,N/A,Item was exactly as described
+ORD-00256,2026-04-18,lagos ,Foodstuff,1,"₦4,580","₦4,580",Card,FALSE,1,Item was exactly as described
+ORD-00257,2026-04-19,Lagos,Home,4,"₦13,980","₦55,920",Transfer,TRUE,N/A,
+ORD-00258,2026-04-20,Lagos,Foodstuff,3,"₦3,820","₦11,460",Cash on delivery,TRUE,3,
+ORD-00259,2026-04-21,Lagos,Phones & Accessories,2,"₦72,880","₦145,760",Transfer,FALSE,4,Customer service was very helpful
+ORD-00260,2026-04-23,Oyo,Home,1,"₦12,900","₦12,900",Transfer,TRUE,4,
+ORD-00261,2026-04-25,Lagos,Foodstuff,1,"₦8,000","₦8,000",Card,TRUE,3,Delivery took longer than promised
+ORD-00262,2026-04-26,Abuja,Foodstuff,2,"₦6,300","₦12,600",Card,TRUE,4,Delivery took longer than promised
+ORD-00263,2026-04-27,Kano,Beauty,4,"₦7,150","₦28,600",Cash on delivery,TRUE,4,
+ORD-00264,2026-04-28,Oyo,Foodstuff,1,"₦4,060","₦4,060",Transfer,FALSE,5,Item was exactly as described
+ORD-00265,2026-04-29,Rivers,Home,4,"₦23,490","₦93,960",USSD,FALSE,5,
+ORD-00266,2026-04-29,Rivers,Beauty,1,"₦12,090","₦12,090",Card,TRUE,4,Fast delivery and good packaging
+ORD-00267,2026-04-30,Kano,Foodstuff,1,"₦4,300","₦4,300",Cash on delivery,TRUE,2,Fast delivery and good packaging
+ORD-00268,2026-05-01,Lagos,Clothing,5,"₦13,460","₦67,300",Card,FALSE,4,Customer service was very helpful
+ORD-00269,2026-05-03,Lagos,Clothing,2,"₦18,880","₦37,760",Transfer,TRUE,5,
+ORD-00270,2026-05-03,Kano,Clothing,2,"₦15,790","₦31,580",Transfer,FALSE,2,
+ORD-00271,2026-05-05,Abuja,Foodstuff,2,"₦8,980","₦17,960",Card,TRUE,5,Fast delivery and good packaging
+ORD-00272,2026-05-07,Kano,Phones & Accessories,3,"₦39,950","₦119,850",Transfer,TRUE,N/A,
+ORD-00273,2026-05-07,Lagos,Foodstuff,2,"₦6,250","₦12,500",Transfer,TRUE,3,Customer service was very helpful
+ORD-00274,2026-05-08,Lagos,Foodstuff,3,"₦3,990","₦11,970",Transfer,TRUE,4,Delivery took longer than promised
+ORD-00275,2026-05-08,Rivers,Foodstuff,1,"₦9,220","₦9,220",Transfer,TRUE,4,Item was exactly as described
+ORD-00276,2026-05-08,Abuja,Home,4,"₦15,160","₦60,640",Card,TRUE,1,Item was exactly as described
+ORD-00277,2026-05-12,Abuja,Home,1,"₦10,500","₦10,500",Transfer,FALSE,5,Item was exactly as described
+ORD-00278,2026-05-12,Kano,Phones & Accessories,1,"₦44,770","₦44,770",Cash on delivery,FALSE,5,Fast delivery and good packaging
+ORD-00279,2026-05-12,Lagos,Clothing,1,"₦14,090","₦14,090",Transfer,TRUE,4,Delivery took longer than promised
+ORD-00280,2026-05-12,Kano,Phones & Accessories,1,"₦74,580","₦74,580",USSD,TRUE,5,Delivery took longer than promised
+ORD-00281,2026-05-13,Lagos,Foodstuff,4,"₦5,030","₦20,120",Cash on delivery,TRUE,4,Customer service was very helpful
+ORD-00282,2026-05-13,Lagos,Foodstuff,2,"₦5,460","₦10,920",Transfer,TRUE,4,
+ORD-00283,2026-05-15,Lagos,Home,3,"₦21,190","₦63,570",Cash on delivery,TRUE,5,Delivery took longer than promised
+ORD-00284,2026-05-19,Abuja,Foodstuff,1,"₦8,170","₦8,170",Card,TRUE,N/A,Delivery took longer than promised
+ORD-00285,2026-05-19,Abuja,Clothing,5,"₦14,420","₦72,100",Card,TRUE,3,
+ORD-00286,2026-05-20,Rivers,Home,1,"₦23,750","₦23,750",Cash on delivery,TRUE,5,
+ORD-00287,2026-05-21,Lagos,Foodstuff,3,"₦6,260","₦18,780",Cash on delivery,FALSE,3,
+ORD-00288,2026-05-27,Lagos,Beauty,5,"₦7,400","₦37,000",Transfer,TRUE,4,Customer service was very helpful
+ORD-00289,2026-05-27,Lagos,Foodstuff,4,"₦5,630","₦22,520",USSD,TRUE,3,Item was exactly as described
+ORD-00290,2026-05-30,Oyo,Beauty,3,"₦8,040","₦24,120",Transfer,TRUE,3,Customer service was very helpful
+ORD-00291,2026-05-30,Rivers,Beauty,5,"₦6,350","₦31,750",Transfer,TRUE,N/A,Item was exactly as described
+ORD-00292,2026-05-31,Abuja,Beauty,2,"₦10,820","₦21,640",Card,TRUE,5,Delivery took longer than promised
+ORD-00293,2026-06-03,Oyo,Home,1,"₦13,060","₦13,060",Transfer,TRUE,N/A,Customer service was very helpful
+ORD-00294,2026-06-03,Oyo,Beauty,1,"₦10,720","₦10,720",Transfer,FALSE,4,Item was exactly as described
+ORD-00295,2026-06-03,Lagos,Home,3,"₦23,440","₦70,320",Card,TRUE,5,Delivery took longer than promised
+ORD-00296,2026-06-04,Lagos,Foodstuff,4,"₦5,410","₦21,640",Card,TRUE,4,Fast delivery and good packaging
+ORD-00297,2026-06-08,Kano,Clothing,1,"₦12,230","₦12,230",USSD,TRUE,4,Item was exactly as described
+ORD-00298,2026-06-09,Lagos,Foodstuff,2,"₦5,250","₦10,500",USSD,FALSE,N/A,
+ORD-00299,2026-06-09,Kano,Foodstuff,2,"₦6,250","₦12,500",Transfer,FALSE,4,Customer service was very helpful
+ORD-00300,2026-06-10,Abuja,Phones & Accessories,1,"₦56,540","₦56,540",Transfer,TRUE,5,Customer service was very helpful
+ORD-00301,2026-06-10,Lagos,Beauty,2,"₦8,630","₦17,260",Card,TRUE,3,
+ORD-00302,2026-06-11,Lagos,Beauty,5,"₦10,300","₦51,500",Transfer,TRUE,4,
+ORD-00303,2026-06-12,Lagos,Foodstuff,4,"₦4,840","₦19,360",Transfer,FALSE,2,
+ORD-00304,2026-06-12,Lagos,Home,5,"₦19,680","₦98,400",Cash on delivery,TRUE,5,Fast delivery and good packaging
+ORD-00305,2026-06-16,Abuja,Foodstuff,2,"₦3,770","₦7,540",Transfer,TRUE,1,
+ORD-00306,2026-06-18,Abuja,Foodstuff,5,"₦6,760","₦33,800",Cash on delivery,TRUE,N/A,Item was exactly as described
+ORD-00307,2026-06-21,Abuja,Beauty,5,"₦8,400","₦42,000",Cash on delivery,FALSE,5,
+ORD-00308,2026-06-23,Abuja,Home,4,"₦16,830","₦67,320",Transfer,TRUE,4,Fast delivery and good packaging
+ORD-00309,2026-06-25,Lagos,Beauty,2,"₦10,830","₦21,660",Transfer,TRUE,5,Delivery took longer than promised
+ORD-00310,2026-06-25,Lagos,Foodstuff,2,"₦6,660","₦13,320",Card,TRUE,4,Item was exactly as described
+ORD-00311,2026-06-25,Kano,Phones & Accessories,2,"₦23,410","₦46,820",Transfer,FALSE,5,
+ORD-00312,2026-06-26,Lagos,Beauty,1,"₦8,180","₦8,180",Cash on delivery,FALSE,N/A,Delivery took longer than promised
+ORD-00313,2026-06-27,Oyo,Phones & Accessories,2,"₦32,940","₦65,880",Card,TRUE,5,
+ORD-00314,2026-06-27,Abuja,Beauty,3,"₦10,580","₦31,740",Transfer,TRUE,3,Delivery took longer than promised
+ORD-00315,2026-06-27,Oyo,Beauty,4,"₦15,100","₦60,400",Cash on delivery,FALSE,3,Item was exactly as described
+ORD-00316,2026-06-27,Lagos,Phones & Accessories,1,"₦41,630","₦41,630",Card,TRUE,4,
+ORD-00317,2026-06-28,Lagos,Home,2,"₦19,070","₦38,140",Transfer,TRUE,5,
+ORD-00318,2026-06-28,Abuja,Phones & Accessories,2,"₦44,540","₦89,080",Transfer,TRUE,N/A,
+ORD-00319,2026-06-28,Kano,Beauty,2,"₦8,860","₦17,720",Card,FALSE,5,Item was exactly as described
+ORD-00320,2026-06-28,Lagos,Clothing,1,"₦17,590","₦17,590",USSD,FALSE,5,
