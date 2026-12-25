@@ -2,17 +2,17 @@
 
 Upload a dataset and see what it says, how strong the evidence is, and what could mislead you.
 
-**Live app:** https://statscope-new-himanwellxxxgnvs.streamlit.app
+**Live app:** https://statscope-himanwell.streamlit.app
 
 ## Features
 
-- Describes what a dataset is about and what each column means
-- Ranks the main findings, each with a chart and an evidence rating
-- Finds links, trends, customer-style groups, curved patterns and unusual values
-- Answers typed questions such as "Which age group spends more?"
-- Checks for missing values, inconsistent spellings and wrong column types
-- Exports a PDF report and a cleaned CSV
-- Reads CSV, Excel, ODS, JSON, Parquet, SPSS, Stata and SAS files
+* Describes what a dataset is about and what each column means
+* Ranks the main findings, each with a chart and an evidence rating
+* Finds links, trends, customer-style groups, curved patterns and unusual values
+* Answers typed questions such as "Which age group spends more?"
+* Checks for missing values, inconsistent spellings and wrong column types
+* Exports a PDF report and a cleaned CSV
+* Reads CSV, Excel, ODS, JSON, Parquet, SPSS, Stata and SAS files
 
 ## Run locally
 
@@ -20,7 +20,7 @@ Needs Python 3.12 or newer.
 
 ```bash
 python -m venv venv
-venv\Scripts\activate
+venv\\Scripts\\activate
 pip install -r requirements.txt
 python -m streamlit run app.py
 ```
@@ -43,3 +43,4 @@ Spearman or Pearson correlation, Kruskal-Wallis, chi-square and k-means, with a 
 pip install pytest
 python -m pytest
 ```
+
